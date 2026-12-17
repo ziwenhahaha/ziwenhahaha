@@ -1,8 +1,8 @@
 # Ziwen Zhang · 张紫闻
 
-- **Reinforcement learning** · **1st place** in the advanced track of Tencent Kaiwu’s Honor of Kings AI Open (2026).
-- **[Daily Paper Reader](https://github.com/ziwenhahaha/daily-paper-reader)** · Creator and maintainer · **1,000+ GitHub stars**.
-- **ICPC** · **Two regional silver medals** — Shenyang (2019) and Jinan (2020).
+- 🏆 **Reinforcement learning** · **1st place in the North China Division (华北赛区)** — Tencent Kaiwu’s Honor of Kings AI Open, Advanced Track (2026).
+- ⭐ **[Daily Paper Reader](https://github.com/ziwenhahaha/daily-paper-reader)** · Creator and maintainer · **1,000+ GitHub stars**.
+- 🥈 **ICPC** · **Two regional silver medals** — Shenyang (2019) and Jinan (2020).
 
 I’m a master’s student at the **University of Chinese Academy of Sciences (UCAS)**, based at the Institute of Automation, CAS. I work on **symbolic regression** and **reinforcement learning for games**.
 
@@ -10,7 +10,7 @@ I’m a master’s student at the **University of Chinese Academy of Sciences (U
 
 ## Reinforcement learning & game AI
 
-**Honor of Kings AI Open · 40th → 26th → 1st (2024–2026)**
+**Honor of Kings AI Open** · 40th (2024) → 26th (2025) → **1st in the North China Division (2026)**
 
 I’ve shared the [local game environment and replay viewer](https://github.com/ziwenhahaha/hok_chase_opensource) for 峡谷追猎 so you can step through matches and inspect how agents behave.
 
